@@ -52,6 +52,14 @@ Declared capability (not live probing); dated real-source evidence lives in [liv
 
 ## Try the local workflow
 
+### Try online in your browser (no local setup)
+
+[![Run Chubby Skills in Browser](https://socialistic.ai/api/embed/chubbyskills-afa94d?lang=en)](https://socialistic.ai/en/skill/chubbyskills-afa94d?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=badge)
+
+Before setting up Python 3.11+, `yt-dlp`, `ffmpeg`, or `funasr`, you can [try document or audio ingest and citation-pack export in the browser](https://socialistic.ai/en/skill/chubbyskills-afa94d?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=hyperlink) with no configuration or API keys required. It accepts uploaded Markdown, TXT, PDF, audio, or transcript files for personal study and note organization (links to platforms behind login/anti-bot checks are not guaranteed from hosted IPs).
+
+---
+
 Requires Python 3.11 or newer on a macOS/Linux shell — check with `python3 --version` first: the 3.9 that ships with macOS runs the core commands but breaks the `subscribe` chain on import (`datetime.UTC`), so install a newer Python or use the virtualenv step below. The core path uses only the standard library: **no pip packages, no API keys, no model downloads.** (The CLI reports in Chinese; the commands are language-neutral.)
 
 ### Path one: capture a real link

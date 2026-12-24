@@ -58,6 +58,14 @@ Chubby Skills 是一套面向内容创作者和个人知识库的 **14 个 Agent
 
 ## 快速开始
 
+### 免装环境直接试用（浏览器）
+
+[![在浏览器运行 Chubby Skills：内容采集与知识库](https://socialistic.ai/api/embed/chubbyskills-afa94d?lang=zh)](https://socialistic.ai/zh/skill/chubbyskills-afa94d?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=badge)
+
+不想先配 Python 3.11+、`yt-dlp`、`ffmpeg` 或 `funasr`，可以先[在浏览器中直接导入本地文件或链接并导出带出处资料包](https://socialistic.ai/zh/skill/chubbyskills-afa94d?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=hyperlink)（免配置、免 API Key，支持上传 Markdown / TXT / PDF / 音频或转录稿用于个人学习与素材整理；受平台登录态与风控限制，不保证受限平台链接可直接在线抓取）。
+
+---
+
 核心链路只用 Python 标准库：**不装第三方包、不配 API Key、不下载模型**。需要 Python 3.11 及以上——先 `python3 --version` 确认一下：macOS 自带的是 3.9，核心命令能跑，但 `subscribe` 订阅链路会在导入时失败，建议 `brew install python@3.12` 或直接用下面的 venv 步骤。
 
 ### 60 秒跑通（一）：抓一条真实链接
